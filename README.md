@@ -47,7 +47,7 @@ The base URL is `/api/`.
 | `GET`  | `/`                  | **Public** | List all incidents. Supports filtering and sorting. |
 | `GET`  | `/{id}/`             | **Public** | Retrieve the details of a single incident.        |
 | `PUT`  | `/{id}/status/`      | **Admin Only**| Update the status of an incident.                 |
-| `GET`  | `/{id}/history/`     | **Admin Only**| View the status change history for an incident.   |
+| `GET`  | `/{id}/history/`     | **Public**| View the status change history for an incident.   |
 
 #### Analytics (`/api/analytics/`)
 

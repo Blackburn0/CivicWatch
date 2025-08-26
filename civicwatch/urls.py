@@ -35,7 +35,7 @@ schema_view = get_schema_view(
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('api/users/', include('users.urls')),
+    path('api/auth/', include('users.urls')),
     path('api/incidents/', include('reports.urls')),
     path('api/analytics/', include('analytics.urls')),
 
